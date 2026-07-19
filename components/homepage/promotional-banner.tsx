@@ -12,7 +12,7 @@ export function PromotionalBanner() {
           <div className="absolute -bottom-20 left-1/4 h-48 w-48 rounded-full bg-secondary/20 blur-2xl" />
           <div className="relative flex flex-col items-start justify-center p-8 md:p-12 lg:p-16">
             <span className="mb-4 inline-block rounded-full bg-white/15 px-3 py-1 text-xs font-bold uppercase tracking-widest text-white">
-              FELI Favorites
+              JGK Favorites
             </span>
             <h2 className="max-w-2xl text-2xl font-bold tracking-tight text-white md:text-3xl lg:text-4xl">
               {promotionalBanner.title}

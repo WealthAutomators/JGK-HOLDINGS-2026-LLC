@@ -53,8 +53,8 @@ export function HeaderSearchBar({ className }: HeaderSearchBarProps) {
           </button>
           <Input
             type="search"
-            placeholder="Search electronics, home, beauty, toys & more..."
-            className="h-11 w-full rounded-lg border-border bg-muted/40 pl-10 pr-4 text-sm shadow-sm focus-visible:ring-primary/25"
+            placeholder="Search departments, brands, products..."
+            className="h-11 w-full rounded-lg border-border bg-muted/40 pl-10 pr-4 text-sm shadow-sm focus-visible:ring-secondary/40"
             value={searchQuery}
             onChange={(e) => {
               setSearchQuery(e.target.value);

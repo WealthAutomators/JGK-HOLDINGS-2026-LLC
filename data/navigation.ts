@@ -3,32 +3,37 @@ import { NavLink } from "@/types";
 export const navigationLinks: NavLink[] = [
   { label: "Home", href: "/" },
   { label: "Shop", href: "/shop" },
-  { label: "Categories", href: "/categories" },
-  { label: "Trending", href: "/shop?sort=rating" },
-  { label: "Electronics", href: "/categories/electronics" },
-  { label: "Home", href: "/categories/home-kitchen" },
-  { label: "Fashion", href: "/categories/fashion-accessories" },
+  { label: "Departments", href: "/categories" },
   { label: "Deals", href: "/shop?sale=true" },
-  { label: "Contact", href: "/contact" },
+  { label: "New Arrivals", href: "/new-arrivals" },
+  { label: "Brands", href: "/#brand-spotlight" },
+  { label: "Support", href: "/faq" },
 ];
 
 export const utilityBarLinks = [
-  { label: "New Weekly Deals", href: "/shop?sale=true" },
-  { label: "Free Shipping Over $75", href: "/shipping" },
+  { label: "Free Shipping on Orders Over $75", href: "/shipping" },
   { label: "Easy Returns", href: "/returns" },
+  { label: "Secure Checkout", href: "/checkout" },
 ];
 
 export const footerLinks = {
-  shop: [
-    { label: "Shop All", href: "/shop" },
-    { label: "Categories", href: "/categories" },
+  departments: [
     { label: "Electronics", href: "/categories/electronics" },
     { label: "Home & Kitchen", href: "/categories/home-kitchen" },
+    { label: "Gaming", href: "/categories/gaming" },
     { label: "Fashion", href: "/categories/fashion-accessories" },
+    { label: "Sports", href: "/categories/sports-outdoors" },
+    { label: "Beauty", href: "/categories/beauty" },
+    { label: "Shop All", href: "/shop" },
+  ],
+  company: [
+    { label: "About Us", href: "/about" },
     { label: "Best Sellers", href: "/best-sellers" },
+    { label: "New Arrivals", href: "/new-arrivals" },
+    { label: "Brand Spotlight", href: "/#brand-spotlight" },
     { label: "Deals", href: "/shop?sale=true" },
   ],
-  customerCare: [
+  support: [
     { label: "Contact Us", href: "/contact" },
     { label: "Track Order", href: "/track-order" },
     { label: "FAQs", href: "/faq" },
@@ -39,7 +44,6 @@ export const footerLinks = {
     { label: "Privacy Policy", href: "/privacy" },
     { label: "Terms & Conditions", href: "/terms" },
     { label: "Refund Policy", href: "/refund" },
-    { label: "About Us", href: "/about" },
   ],
 };
 

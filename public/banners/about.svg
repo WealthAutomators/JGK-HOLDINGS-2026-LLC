@@ -7,16 +7,16 @@
   </defs>
   <rect width="1000" height="760" fill="url(#aboutBg)"/>
   <circle cx="168" cy="132" r="86" fill="#06B6D4" opacity="0.10"/>
-  <circle cx="870" cy="146" r="110" fill="#2563EB" opacity="0.10"/>
-  <circle cx="818" cy="628" r="120" fill="#F97316" opacity="0.12"/>
+  <circle cx="870" cy="146" r="110" fill="#0F172A" opacity="0.10"/>
+  <circle cx="818" cy="628" r="120" fill="#0EA5E9" opacity="0.12"/>
   <rect x="124" y="122" width="752" height="516" rx="34" fill="#FFFFFF" stroke="#E2E8F0"/>
   <rect x="176" y="188" width="290" height="214" rx="28" fill="#DBEAFE"/>
-  <rect x="506" y="188" width="254" height="22" rx="11" fill="#2563EB" opacity="0.18"/>
+  <rect x="506" y="188" width="254" height="22" rx="11" fill="#0F172A" opacity="0.18"/>
   <rect x="506" y="230" width="296" height="16" rx="8" fill="#94A3B8" opacity="0.32"/>
   <rect x="506" y="262" width="278" height="16" rx="8" fill="#94A3B8" opacity="0.24"/>
   <rect x="506" y="294" width="240" height="16" rx="8" fill="#94A3B8" opacity="0.24"/>
-  <rect x="176" y="448" width="648" height="24" rx="12" fill="#2563EB" opacity="0.12"/>
+  <rect x="176" y="448" width="648" height="24" rx="12" fill="#0F172A" opacity="0.12"/>
   <rect x="176" y="496" width="604" height="16" rx="8" fill="#94A3B8" opacity="0.26"/>
   <rect x="176" y="528" width="548" height="16" rx="8" fill="#94A3B8" opacity="0.18"/>
-  <text x="506" y="118" text-anchor="middle" fill="#111827" font-family="Inter, system-ui, sans-serif" font-size="32" font-weight="800">FELI VENTURES LLC</text>
+  <text x="506" y="118" text-anchor="middle" fill="#111827" font-family="Inter, system-ui, sans-serif" font-size="32" font-weight="800">JGK HOLDINGS 2026 LLC</text>
 </svg>

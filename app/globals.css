@@ -3,19 +3,20 @@
 :root {
   --background: #f8fafc;
   --foreground: #111827;
-  --primary: #2563eb;
+  --primary: #0f172a;
   --primary-foreground: #ffffff;
-  --secondary: #f97316;
+  --secondary: #0ea5e9;
   --secondary-foreground: #ffffff;
-  --accent: #06b6d4;
+  --accent: #f97316;
   --accent-foreground: #ffffff;
   --emerald: #f97316;
-  --muted: #eff6ff;
+  --muted: #f1f5f9;
   --muted-foreground: #64748b;
   --border: #e2e8f0;
-  --ring: #2563eb;
+  --ring: #0ea5e9;
   --card: #ffffff;
-  --radius: 14px;
+  --dark: #111827;
+  --radius: 12px;
 }
 
 @theme inline {
@@ -34,15 +35,26 @@
   --color-border: var(--border);
   --color-ring: var(--ring);
   --color-card: var(--card);
+  --color-dark: var(--dark);
   --font-sans: var(--font-inter);
-  --radius-lg: 14px;
-  --radius-xl: 14px;
+  --font-heading: var(--font-space-grotesk);
+  --radius-lg: 12px;
+  --radius-xl: 16px;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-space-grotesk), var(--font-inter), system-ui, sans-serif;
 }
 
 @keyframes accordion-down {
@@ -80,5 +92,5 @@ a {
 }
 
 a:hover {
-  color: var(--accent);
+  color: var(--secondary);
 }

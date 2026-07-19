@@ -78,7 +78,7 @@ export function Navbar() {
                 <Link href="/cart" aria-label="Cart">
                   <ShoppingBag className="h-[18px] w-[18px]" />
                   {itemCount > 0 && (
-                    <span className="absolute -right-0.5 -top-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-secondary text-[10px] font-bold text-white">
+                    <span className="absolute -right-0.5 -top-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-accent text-[10px] font-bold text-white">
                       {itemCount}
                     </span>
                   )}
@@ -104,10 +104,10 @@ export function Navbar() {
                   <Link
                     href={link.href}
                     className={cn(
-                      "block rounded-full px-4 py-2 text-sm font-semibold transition-colors",
+                      "block rounded-lg px-4 py-2 text-sm font-semibold transition-colors",
                       isActive(link.href)
                         ? "bg-primary text-white"
-                        : "text-foreground/80 hover:bg-primary/8 hover:text-primary"
+                        : "text-foreground/80 hover:bg-muted hover:text-secondary"
                     )}
                   >
                     {link.label}

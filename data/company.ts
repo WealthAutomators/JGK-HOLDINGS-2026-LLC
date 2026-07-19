@@ -1,17 +1,18 @@
 export const company = {
-  name: "FELI VENTURES LLC",
-  tagline: "Modern Living. Better Shopping.",
+  name: "JGK HOLDINGS 2026 LLC",
+  tagline: "Smarter Shopping Starts Here.",
   description:
-    "FELI VENTURES LLC is a bright modern marketplace for electronics, home essentials, beauty, toys, gaming, wellness, and everyday favorites curated for smarter shopping.",
-  email: "feliventuresllc@gmail.com",
+    "JGK HOLDINGS 2026 LLC is a premium modern marketplace for electronics, home essentials, kitchen upgrades, beauty, gaming, fashion, and everyday favorites curated for smarter shopping.",
+  email: "jgkholdings2026llc@gmail.com",
   address: {
-    street: "3313 OLD LARGO RD",
-    city: "UPPER MARLBORO",
-    state: "MD",
-    zip: "",
+    street: "207 E 15TH ST AVE",
+    city: "BELTON",
+    state: "TX",
+    zip: "76513",
     country: "United States",
   },
   social: {},
-  hours: "Mon–Fri: 9am–6pm EST",
-  copyright: `© ${new Date().getFullYear()} FELI VENTURES LLC. All rights reserved.`,
+  hours: "Mon–Fri: 9am–6pm CST",
+  copyright: `© ${new Date().getFullYear()} JGK HOLDINGS 2026 LLC. All rights reserved.`,
+  website: "https://jgkholdings2026llc.com",
 };

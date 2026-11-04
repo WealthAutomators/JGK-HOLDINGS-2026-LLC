@@ -96,3 +96,11 @@ a {
     color: var(--secondary);
   }
 }
+
+/* mobile-overflow-guard */
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+  }
+}

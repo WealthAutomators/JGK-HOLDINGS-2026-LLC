@@ -40,7 +40,7 @@ export function MagazineGridHero() {
                 {feature.description}
               </p>
               <div className="mt-6">
-                <Button asChild size="lg" className="bg-white text-primary hover:bg-secondary hover:text-white">
+                <Button asChild size="lg" className="bg-white text-primary hover:bg-primary hover:text-white">
                   <Link href={feature.ctaLink}>{feature.ctaText}</Link>
                 </Button>
               </div>

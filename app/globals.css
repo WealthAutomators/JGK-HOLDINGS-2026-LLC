@@ -91,6 +91,8 @@ a {
   transition: color 0.2s ease;
 }
 
-a:hover {
-  color: var(--secondary);
+@layer base {
+  a:hover {
+    color: var(--secondary);
+  }
 }

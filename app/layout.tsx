@@ -56,14 +56,6 @@ const organizationSchema = {
   email: company.email,
   slogan: company.tagline,
   url: company.website,
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: company.address.street,
-    addressLocality: company.address.city,
-    addressRegion: company.address.state,
-    postalCode: company.address.zip,
-    addressCountry: company.address.country,
-  },
 };
 
 export default function RootLayout({

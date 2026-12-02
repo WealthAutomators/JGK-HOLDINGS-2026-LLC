@@ -31,7 +31,7 @@ export default function AboutPage() {
               essentials, wellness finds, and lifestyle favorites in one clean marketplace.
             </p>
             <p className="mt-4">
-              Based in Belton, Texas, we focus on offering a curated mix of quality,
+              We focus on offering a curated mix of quality,
               value, and convenience. Every item is chosen to support modern living, and our team is
               committed to a smooth shopping experience from first click to final delivery update.
             </p>

@@ -11,7 +11,7 @@ export function CustomerReviews() {
       <Container>
         <SectionHeading
           title="Customer Reviews"
-          subtitle="Verified shoppers sharing honest feedback from across the JGK marketplace."
+          subtitle="What customers say about the products they use every day."
           centered
         />
         <div className="columns-1 gap-5 sm:columns-2 lg:columns-3 xl:columns-4">

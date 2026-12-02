@@ -12,7 +12,7 @@ export const testimonials = [
     name: "Elena R.",
     rating: 5,
     text: "The ForgeLite Ceramic Nonstick Cookware Set feels well made and looks even better in person. Oven-safe lids, stay-cool handles — every detail works the way it should.",
-    location: "Belton, TX",
+    location: "Denver, CO",
     verified: true,
   },
   {
